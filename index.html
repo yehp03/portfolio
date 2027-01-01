@@ -41,6 +41,8 @@ h2{font-size:26px;margin-bottom:6px}
 .t1{background:linear-gradient(135deg,#1d3a8a,#0ea5a4)}
 .t2{background:linear-gradient(135deg,#7c2d12,#f59e0b)}
 .t3{background:linear-gradient(135deg,#3b0764,#db2777)}
+.t4{background:linear-gradient(135deg,#14532d,#22c55e)}
+.t5{background:linear-gradient(135deg,#1e3a5f,#38bdf8)}
 .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:16px;counter-reset:s}
 .step{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:20px}
 .step::before{counter-increment:s;content:counter(s);display:flex;width:34px;height:34px;border-radius:50%;background:linear-gradient(135deg,var(--acc),var(--acc2));color:#06121f;font-weight:800;align-items:center;justify-content:center;margin-bottom:12px}
@@ -54,7 +56,7 @@ footer{padding:32px 0 44px;color:var(--muted);font-size:13px;text-align:center}
 <body>
 <div class="wrap">
 <nav>
-  <div class="logo">Your<span>Name</span>.dev</div>
+  <div class="logo">yehp<span>03</span>.dev</div>
   <div class="navlinks"><a href="#services">服务</a><a href="#works">作品</a><a href="#process">流程</a><a href="#contact">联系</a></div>
 </nav>
 
@@ -94,6 +96,8 @@ footer{padding:32px 0 44px;color:var(--muted);font-size:13px;text-align:center}
   <div class="grid">
     <a class="card work" href="../demo-company/index.html"><div class="thumb t1">🏢</div><h3>企业官网模板</h3><p>导航、业务介绍、案例展示、数据看板、联系表单校验，响应式适配手机。</p></a>
     <a class="card work" href="../demo-tool/index.html"><div class="thumb t2">🖼️</div><h3>图片压缩工具</h3><p>纯前端 Canvas 实现：拖拽上传、压缩/转格式/改尺寸、批量下载，文件不上传服务器。</p></a>
+    <a class="card work" href="../demo-todo/index.html"><div class="thumb t4">✅</div><h3>任务清单 Todo</h3><p>增删改、优先级、筛选与统计，localStorage 持久化，刷新不丢失，数据只存本地。</p></a>
+    <a class="card work" href="../demo-markdown/index.html"><div class="thumb t5">📝</div><h3>Markdown 编辑器</h3><p>手写解析器实时预览，字数统计，导出 .md / HTML，零外部依赖。</p></a>
     <div class="card work"><div class="thumb t3">🤖</div><h3>AI 应用（筹备中）</h3><p>AI 文案/图片生成类应用演示，敬请期待；也可按你的需求定制开发。</p></div>
   </div>
 </section>
