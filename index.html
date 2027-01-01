@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Your Name · 全栈开发 / 网站搭建</title>
+<meta name="description" content="个人开发者作品集：企业官网、落地页、Web 小工具、AI 应用开发。">
+<style>
+:root{--bg:#0b1020;--panel:#121a33;--line:#24305a;--text:#eef2ff;--muted:#9fb0d8;--acc:#6c8cff;--acc2:#37e0b0;--warn:#ffb454}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:"PingFang SC","Microsoft YaHei",system-ui,sans-serif;background:radial-gradient(1000px 500px at 80% -10%,#1d2c63 0,transparent 60%),var(--bg);color:var(--text);line-height:1.7}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:20px 0}
+.logo{font-weight:800;font-size:20px}.logo span{color:var(--acc2)}
+.navlinks{display:flex;gap:22px;color:var(--muted);font-size:15px}
+.navlinks a:hover{color:var(--text)}
+.hero{padding:64px 0 48px}
+.badge{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:4px 14px;color:var(--acc2);font-size:13px;margin-bottom:18px}
+h1{font-size:clamp(32px,5.5vw,54px);line-height:1.2;font-weight:800}
+h1 em{font-style:normal;background:linear-gradient(90deg,var(--acc),var(--acc2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{color:var(--muted);max-width:640px;margin:18px 0 28px;font-size:17px}
+.btn{display:inline-block;padding:12px 26px;border-radius:12px;font-weight:700;font-size:15px}
+.btn-p{background:linear-gradient(90deg,var(--acc),#4a6cf7);color:#fff}
+.btn-g{border:1px solid var(--line);color:var(--text);margin-left:12px}
+section{padding:44px 0}
+h2{font-size:26px;margin-bottom:6px}
+.sub{color:var(--muted);margin-bottom:24px;font-size:15px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:22px;transition:.2s}
+.card:hover{transform:translateY(-3px);border-color:var(--acc)}
+.card h3{font-size:18px;margin-bottom:8px}
+.card p{color:var(--muted);font-size:14px}
+.price{color:var(--warn);font-weight:800;font-size:20px;margin-top:12px}
+.price small{color:var(--muted);font-weight:400;font-size:13px}
+.tags{display:flex;flex-wrap:wrap;gap:10px}
+.tag{border:1px solid var(--line);border-radius:999px;padding:6px 16px;font-size:14px;color:var(--muted)}
+.tag b{color:var(--text)}
+.work{display:block}
+.work .thumb{height:150px;border-radius:12px;margin-bottom:16px;display:flex;align-items:center;justify-content:center;font-size:44px}
+.t1{background:linear-gradient(135deg,#1d3a8a,#0ea5a4)}
+.t2{background:linear-gradient(135deg,#7c2d12,#f59e0b)}
+.t3{background:linear-gradient(135deg,#3b0764,#db2777)}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:16px;counter-reset:s}
+.step{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:20px}
+.step::before{counter-increment:s;content:counter(s);display:flex;width:34px;height:34px;border-radius:50%;background:linear-gradient(135deg,var(--acc),var(--acc2));color:#06121f;font-weight:800;align-items:center;justify-content:center;margin-bottom:12px}
+.step p{color:var(--muted);font-size:14px}
+.contact{background:linear-gradient(135deg,#16235c,#0c3b34);border:1px solid var(--line);border-radius:20px;padding:36px;text-align:center}
+.contact p{color:var(--muted);margin:10px 0 20px}
+footer{padding:32px 0 44px;color:var(--muted);font-size:13px;text-align:center}
+@media(max-width:640px){.navlinks{display:none}.btn-g{margin:12px 0 0}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav>
+  <div class="logo">Your<span>Name</span>.dev</div>
+  <div class="navlinks"><a href="#services">服务</a><a href="#works">作品</a><a href="#process">流程</a><a href="#contact">联系</a></div>
+</nav>
+
+<header class="hero">
+  <span class="badge">● 正在接单 · 远程交付</span>
+  <h1>帮你把想法做成<br><em>能上线赚钱的网站</em></h1>
+  <p>全栈开发者，专注企业官网、产品落地页、Web 小工具与 AI 应用。需求确认清楚再动手，分阶段交付验收，源码完整交付，不玩消失。</p>
+  <a class="btn btn-p" href="#contact">聊聊你的项目</a>
+  <a class="btn btn-g" href="#works">先看作品 ↓</a>
+</header>
+
+<section id="skills">
+  <h2>技术栈</h2>
+  <p class="sub">前后端一条龙，部署上线全包。</p>
+  <div class="tags">
+    <span class="tag"><b>HTML/CSS/JS</b></span><span class="tag"><b>Vue / React</b></span>
+    <span class="tag"><b>Node.js</b></span><span class="tag"><b>Python</b></span>
+    <span class="tag"><b>MySQL / SQLite</b></span><span class="tag"><b>微信小程序</b></span>
+    <span class="tag"><b>AI 接口集成</b></span><span class="tag"><b>服务器部署</b></span>
+  </div>
+</section>
+
+<section id="services">
+  <h2>服务与参考价</h2>
+  <p class="sub">明码标价，最终报价以需求确认为准；平台托管收款，验收后放款。</p>
+  <div class="grid">
+    <div class="card"><h3>企业官网 / 落地页</h3><p>响应式设计、产品展示、表单收集、SEO 基础优化，含部署上线。</p><div class="price">¥500 起 <small>/ 3–5 天</small></div></div>
+    <div class="card"><h3>Web 小工具 / 后台</h3><p>数据处理、图片工具、内部管理系统、API 对接，按功能报价。</p><div class="price">¥800 起 <small>/ 5–10 天</small></div></div>
+    <div class="card"><h3>小程序 / AI 应用</h3><p>微信小程序、AI 对话/生成类应用、支付与登录集成。</p><div class="price">¥2000 起 <small>/ 1–3 周</small></div></div>
+    <div class="card"><h3>改版 / 修 Bug</h3><p>老站改版、性能优化、功能新增、疑难 Bug 定位修复。</p><div class="price">¥100 起 <small>/ 当天起</small></div></div>
+  </div>
+</section>
+
+<section id="works">
+  <h2>作品演示</h2>
+  <p class="sub">点开就能看，都是可直接运行的成品（演示数据为虚构）。</p>
+  <div class="grid">
+    <a class="card work" href="../demo-company/index.html"><div class="thumb t1">🏢</div><h3>企业官网模板</h3><p>导航、业务介绍、案例展示、数据看板、联系表单校验，响应式适配手机。</p></a>
+    <a class="card work" href="../demo-tool/index.html"><div class="thumb t2">🖼️</div><h3>图片压缩工具</h3><p>纯前端 Canvas 实现：拖拽上传、压缩/转格式/改尺寸、批量下载，文件不上传服务器。</p></a>
+    <div class="card work"><div class="thumb t3">🤖</div><h3>AI 应用（筹备中）</h3><p>AI 文案/图片生成类应用演示，敬请期待；也可按你的需求定制开发。</p></div>
+  </div>
+</section>
+
+<section id="process">
+  <h2>接单流程</h2>
+  <p class="sub">四步走，每步确认再下一步，不扯皮。</p>
+  <div class="steps">
+    <div class="step"><h3>需求确认</h3><p>聊清功能、页面、工期，出一页书面确认单，你点头再开工。</p></div>
+    <div class="step"><h3>报价托管</h3><p>固定价或分里程碑，款项走平台托管，验收通过才放款。</p></div>
+    <div class="step"><h3>开发交付</h3><p>阶段性发演示链接，你边看边提意见，不憋大招。</p></div>
+    <div class="step"><h3>上线售后</h3><p>部署上线、源码交付，含 30 天免费 Bug 修复。</p></div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="contact">
+    <h2>有项目想做？</h2>
+    <p>把需求简单描述发我（做什么、给谁用、期望工期），24 小时内回复方案与报价。</p>
+    <a class="btn btn-p" href="mailto:you@example.com">发邮件咨询</a>
+    <p style="margin-top:18px;font-size:14px">联系方式待填：邮箱 you@example.com · 微信 / GitHub 待填</p>
+  </div>
+</section>
+
+<footer>© 2027 Your Name · 本站为作品集演示 · 源码见 GitHub（待填）</footer>
+</div>
+<script>
+// 平滑滚动 + 导航高亮（纯前端，无依赖）
+document.querySelectorAll('a[href^="#"]').forEach(a=>{
+  a.addEventListener('click',e=>{
+    const t=document.querySelector(a.getAttribute('href'));
+    if(t){e.preventDefault();t.scrollIntoView({behavior:'smooth'});}
+  });
+});
+</script>
+</body>
+</html>
